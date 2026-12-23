@@ -1,0 +1,8 @@
+{
+  "name": "oregon-entrail",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": { "build": "bun build.js" }
+}
