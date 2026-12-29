@@ -46,6 +46,7 @@ The tests need [uv](https://docs.astral.sh/uv/) and Node:
 uv run test/ui.py webkit     # phone size, Safari's engine
 uv run test/ui.py chromium   # desktop size
 uv run test/play.py 5 3 wise # a bot plays whole trips
+uv run test/resume.py        # saves, deaths and keys never lose your place
 node test/balance.js         # how often each profession makes it
 ```
 
