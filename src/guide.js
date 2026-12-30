@@ -36,7 +36,7 @@ export const GUIDE = [
     `The wagon carries sugar to eat, coats for the acid, shot for hunting, spare parts, and iron, which is what everybody out here takes for money.`,
     `The oxen are E. coli. They're family, close enough that Thanksgiving is awkward, and they do have tails. Three make a full team. With one you'll get there about when the settler's grandchildren do.`,
     `Things break. A carpenter can fix most of it. A banker can stand near it and describe the problem.`,
-  ], fact: `The body really does hide its iron from germs, and Shigella has several tools for stealing it. It's the closest thing to money down there.` },
+  ], fact: `The body hides its iron from germs, and Shigella has several tools for stealing it. It's the closest thing to money down there.` },
   { id: 'places', full: 1, t: 'The country ahead', draw: (c, t) => A.map(c, 150 + Math.sin(t * 0.4) * 150, LANDMARKS, t), p: () => [`It's 300 inches from the teeth to Colon Territory. These are the stops.`], list: LANDMARKS.map((l) => [`${l.at} in.`, l.name[0].toUpperCase() + l.name.slice(1), PLACES[l.id]]),
     fact: `About 25 feet is the textbook figure for a living adult. Food usually clears the stomach in 2 to 5 hours and the small intestine in 2 to 6. You're slower because you keep stopping to shoot bacon.` },
   { id: 'settler', t: 'The settler', draw: settler('walk', 9), p: (Z) => [
@@ -49,7 +49,7 @@ export const GUIDE = [
     `Laudanum is opium in alcohol. It stops everything, including the settler, so enjoy it.`,
     `Calomel is mercury, and it empties a person fast. Doctors gave it for dysentery, which is like treating a flood with a hose.`,
     `Castor oil works the same direction. Tie down anything you'd like to keep.`,
-  ], fact: `Peppermint does relax the gut, and it's the only thing on that list you'd be offered today. Opium really does slow everything down, and castor oil really does the opposite.` },
+  ], fact: `Peppermint relaxes the gut, and it's the only thing on that list you'd be offered today. Opium slows everything down, and castor oil does the opposite.` },
   { id: 'tips', t: 'How to stay alive', draw: (c, t) => roll(c, 'ileum', t, { art: 'macro', speed: 0 }), p: () => [
     `Buy three oxen, five coats and more sugar than feels reasonable. Starving is the most popular way to die out here and the least interesting.`,
     `Hunt when sugar drops under about a hundred. You can carry 100 grains back, no matter how much bacon you shoot. The corn is not food. The corn is just passing through.`,
@@ -57,7 +57,7 @@ export const GUIDE = [
     `When a macrophage shows up, think about letting it eat you. It works more often than it should.`,
     `Get there with three or more and the settler doesn't make it. With one or two, it's just a very bad week for everybody. The farmer starts poor and scores triple.`,
     `Your trip saves by itself after every step. Open the menu to keep up to three extra saves, or to walk away and come back later. Saves stay in this browser on this device.`,
-  ], fact: `Getting eaten is a real Shigella move. It breaks out of the bubble inside the macrophage, and then the macrophage dies.` },
+  ], fact: `Shigella can survive being eaten. It breaks out of the bubble inside the macrophage, and then the macrophage dies.` },
   { id: 'game', full: 1, t: 'The 1971 game', draw: (c, t) => { const W = c.canvas.width; A.px(c, 0, 0, W, A.H, '#04140a'); const L = ['YOU HAVE DIED OF', 'DYSENTERY.', '', 'TYPE BANG:', '>' + 'BANG'.slice(0, Math.floor(t * 2) % 6) + (t % 0.8 < 0.4 ? '_' : '')]; L.forEach((l, i) => A.ptext(c, l, W / 2 - 62, 28 + i * 24, '#58f078')); for (let y = 0; y < A.H; y += 3) A.px(c, 0, y, W, 1, 'rgba(0,0,0,.35)'); }, p: () => [
     `In 1971 a student teacher named Don Rawitsch had to teach the westward trail to eighth graders in Minneapolis. He and two friends, Bill Heinemann and Paul Dillenberger, wrote a game for it in about two weeks. His class played it on December 3.`,
     `There were no pictures. To shoot something you typed BANG, and if you typed it slowly you went hungry, which is still the best argument anyone's made for spelling.`,

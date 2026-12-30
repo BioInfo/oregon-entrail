@@ -58,7 +58,7 @@ export const LM = {
     text: (S) => `The trail runs alongside a pale wall for most of a day. Then the wall turns around and looks at you. "Morning," says the tapeworm. "Been here since Ohio. ${Z(S)} doesn't know."`,
     fact: 'A beef tapeworm can pass 20 feet and live for years in one person. It hangs on by the head with four suckers and helps itself to supper.',
     choices: [
-      { t: 'Pay 60 grains of sugar to ride the tapeworm', ok: (S) => S.inv.sugar >= 60, f: (S) => { add(S, 'sugar', -60); const n = move(S, 26); healAll(S, 8); return `You ride ${n} inches on the back of the tapeworm. He tells you about Ohio the entire way.`; } },
+      { t: 'Pay 60 grains to ride the tapeworm', ok: (S) => S.inv.sugar >= 60, f: (S) => { add(S, 'sugar', -60); const n = move(S, 26); healAll(S, 8); return `You ride ${n} inches on the back of the tapeworm. He tells you about Ohio the entire way.`; } },
       { t: 'Ask what lies ahead', f: (S) => { S.flags = { ...S.flags, tip: 1 }; return '"Fort Peyer is soldiers," he says. "Don\'t go in the front. And when you hit the big valve, tie everything down. After that it\'s all river." He thinks a while. "Never been myself. I\'m attached here."'; } },
       { t: 'Ask him for something to eat', f: (S) => { if (chance(S, 0.6)) { add(S, 'sugar', 45); return 'He lets you have 45 grains. "Plenty more where that came from," he says. "It isn\'t mine."'; } return '"I\'m eating for four thousand segments," he says, and turns back into a wall.'; } },
     ],
