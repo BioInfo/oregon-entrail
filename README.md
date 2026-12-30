@@ -23,7 +23,7 @@ If you have dysentery yourself, see a doctor and drink clean water.
 
 ## Run it or change it
 
-The whole game is one HTML file with no network calls, no tracking and no libraries. Open `dist/index.html` and play.
+The game is one HTML file with no network calls, no tracking and no libraries. Open `dist/index.html` and play.
 
 To build it you need [Bun](https://bun.sh):
 
