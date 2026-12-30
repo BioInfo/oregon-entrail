@@ -1,8 +1,8 @@
 # Oregon Entrail
 
-**You are the dysentery.** Lead five Shigella and a covered wagon through 25 feet of settler, and reach the colon before the settler reaches the surgeon at Fort Laramie.
+A free browser game that plays like the old Oregon Trail, except **you are the dysentery.** Lead five Shigella and a covered wagon through 25 feet of settler, and reach the colon before the settler reaches the surgeon at Fort Laramie.
 
-**[Play it in your browser](https://oregonentrail.jandsgroupllc.com)**. It's free, it works on a phone, and there's nothing to install.
+**[Play it in your browser](https://oregonentrail.jandsgroupllc.com)**. It works on a phone, and there's nothing to install.
 
 [![The title screen: a covered wagon pulled by two E. coli crosses a pink gut landscape, followed by five Shigella in hats](dist/og.png)](https://oregonentrail.jandsgroupllc.com)
 
@@ -47,6 +47,7 @@ uv run test/ui.py webkit     # phone size, Safari's engine
 uv run test/ui.py chromium   # desktop size
 uv run test/play.py 5 3 wise # a bot plays whole trips
 uv run test/resume.py        # saves, deaths and keys never lose your place
+uv run test/press.py         # a slow press on Stop still counts
 node test/balance.js         # how often each profession makes it
 ```
 
